@@ -1,0 +1,182 @@
+.stage {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin: 0 var(--gutter);
+  padding: 20px clamp(20px, 3vw, 36px);
+  border-radius: var(--radius-lg);
+  background: var(--teal);
+  overflow: hidden;
+  animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.stage > :global(svg:first-child) {
+  z-index: -1;
+}
+
+.mascotArea {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  flex: 1 1 420px;
+}
+
+.mascotButton {
+  flex: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  --cream: #f6f3ea;
+}
+
+.bubble {
+  position: relative;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  max-width: 520px;
+  min-height: 64px;
+  padding: 14px 20px;
+  border-radius: 22px;
+  background: var(--cream);
+  color: var(--navy);
+  filter: drop-shadow(0 3px 0 rgb(39 43 56 / 0.18));
+}
+
+/* Colita del globo apuntando a Aster */
+.bubble::before {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  background: inherit;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.message {
+  position: relative;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.pop {
+  display: inline-block;
+  animation: pop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.speaker {
+  font-weight: 800;
+  font-style: italic;
+}
+
+.undo {
+  position: relative;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--cream);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 18px 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cream);
+  color: var(--navy);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 3px 0 rgb(39 43 56 / 0.25);
+  transition:
+    transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.2s ease;
+}
+
+.action:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 0 rgb(39 43 56 / 0.25);
+}
+
+.action:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 0 rgb(39 43 56 / 0.25);
+}
+
+.action svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.action:hover svg {
+  animation: wiggle 0.5s ease;
+}
+
+.primary {
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.stage :focus-visible {
+  outline-color: var(--navy);
+}
+
+@keyframes pop {
+  from { opacity: 0; transform: translateY(6px) scale(0.96); }
+}
+
+@keyframes wiggle {
+  25% { transform: rotate(-14deg); }
+  75% { transform: rotate(14deg); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+}
+
+@media (max-width: 640px) {
+  .mascotArea {
+    flex-basis: 100%;
+  }
+
+  .actions {
+    width: 100%;
+  }
+
+  .action {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+}

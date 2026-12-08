@@ -1,0 +1,26 @@
+.main {
+  display: grid;
+  gap: var(--gutter);
+  padding-bottom: var(--gutter);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas:
+    'html preview'
+    'css preview';
+  gap: var(--gutter);
+  height: clamp(560px, calc(100dvh - 250px), 960px);
+  padding: 0 var(--gutter);
+}
+
+@media (max-width: 900px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 340px 340px 520px;
+    grid-template-areas: 'html' 'css' 'preview';
+    height: auto;
+  }
+}

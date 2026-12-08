@@ -1,0 +1,94 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 0 10px 10px;
+  border-radius: var(--radius-lg);
+  background: var(--pink);
+  animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--delay, 0ms);
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 4px 10px;
+}
+
+.dots {
+  display: flex;
+  gap: 6px;
+}
+
+.dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--navy);
+}
+
+.dots span:nth-child(2) { background: var(--yellow); }
+.dots span:nth-child(3) { background: var(--cream); }
+
+.chip {
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--cream);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.live {
+  margin-left: auto;
+  width: 30px;
+  height: 30px;
+}
+
+.live svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.live g {
+  transform-origin: 60px 55px;
+}
+
+.live line {
+  stroke: var(--navy);
+  stroke-width: 22;
+  stroke-linecap: round;
+}
+
+.updating g {
+  animation: spin 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.frameWrap {
+  flex: 1;
+  min-height: 0;
+  border-radius: calc(var(--radius-lg) - 8px);
+  background: #fff;
+  overflow: hidden;
+}
+
+.frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #fff;
+}
+
+@keyframes spin {
+  to { transform: rotate(144deg); }
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+}

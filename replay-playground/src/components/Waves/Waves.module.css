@@ -1,0 +1,39 @@
+.waves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.waves path {
+  fill: none;
+  stroke-width: 34;
+  stroke-linecap: round;
+}
+
+.teal path {
+  stroke: var(--aqua);
+}
+
+.pink path {
+  stroke: var(--pink-light);
+}
+
+.yellow path {
+  stroke: var(--yellow-light);
+}
+
+.drift {
+  animation: drift 26s linear infinite;
+}
+
+.slow {
+  animation-duration: 38s;
+  animation-direction: reverse;
+}
+
+@keyframes drift {
+  from { transform: translateX(0); }
+  to { transform: translateX(-600px); }
+}
