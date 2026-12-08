@@ -12,7 +12,7 @@
     'html preview'
     'css preview';
   gap: var(--gutter);
-  height: clamp(560px, calc(100dvh - 250px), 960px);
+  height: clamp(480px, calc(100dvh - 214px), 960px);
   padding: 0 var(--gutter);
 }
 

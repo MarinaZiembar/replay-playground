@@ -26,7 +26,7 @@ export default function Stage({ mascot, onPoke, onExample, onClear, onDownload, 
 
       <div className={styles.mascotArea}>
         <button type="button" className={styles.mascotButton} onClick={poke} tabIndex={-1} aria-hidden="true">
-          <Mascot mood={mascot.mood} legs={mascot.legs} look={mascot.look} size={112} spinning={spinning} />
+          <Mascot mood={mascot.mood} legs={mascot.legs} look={mascot.look} size={80} spinning={spinning} />
         </button>
 
         <div className={styles.bubble}>
