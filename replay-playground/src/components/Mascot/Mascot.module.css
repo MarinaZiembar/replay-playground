@@ -1,8 +1,8 @@
 .mascot {
   display: block;
   overflow: visible;
-  --mascot-ink: var(--navy);
-  --mascot-face: var(--cream);
+  --mascot-ink: var(--ink);
+  --mascot-face: var(--paper);
 }
 
 .arm {

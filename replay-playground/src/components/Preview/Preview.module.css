@@ -4,7 +4,7 @@
   min-height: 0;
   padding: 0 10px 10px;
   border-radius: var(--radius-lg);
-  background: var(--grain), var(--magenta);
+  background: var(--grain), var(--red);
   animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--delay, 0ms);
 }
@@ -25,18 +25,18 @@
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--navy);
+  background: var(--ink);
 }
 
 .dots span:nth-child(2) { background: var(--yellow); }
-.dots span:nth-child(3) { background: var(--cream); }
+.dots span:nth-child(3) { background: var(--paper); }
 
 .chip {
   margin: 0;
   padding: 6px 14px;
   border-radius: 999px;
-  background: var(--navy);
-  color: var(--cream);
+  background: var(--ink);
+  color: var(--paper);
   font-size: 0.85rem;
   font-weight: 800;
   letter-spacing: 0.08em;
@@ -60,7 +60,7 @@
 }
 
 .live line {
-  stroke: var(--navy);
+  stroke: var(--ink);
   stroke-width: 22;
   stroke-linecap: round;
 }

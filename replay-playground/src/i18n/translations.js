@@ -6,10 +6,10 @@ const NOTION_CSS = 'https://www.notion.so/marina-ziembar/CSS3-bf5db88e813d44f88c
  * el texto se resuelve en cada paquete de idioma.
  */
 export const GUIDES = [
-  { id: 'intro', glyph: '{ }', color: 'royal', link: null },
-  { id: 'design', glyph: '✦', color: 'magenta', link: null },
+  { id: 'intro', glyph: '{ }', color: 'blue', link: null },
+  { id: 'design', glyph: '✦', color: 'pink', link: null },
   { id: 'html', glyph: '</>', color: 'orange', link: NOTION_HTML },
-  { id: 'css', glyph: '#', color: 'mint', link: NOTION_CSS },
+  { id: 'css', glyph: '#', color: 'green', link: NOTION_CSS },
   { id: 'jobs', glyph: '↑', color: 'yellow', link: null },
 ];
 

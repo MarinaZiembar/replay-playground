@@ -19,7 +19,7 @@ export default function Stage({ mascot, onPoke, onExample, onClear, onDownload, 
 
   return (
     <section className={styles.stage} aria-labelledby="stage-title">
-      <Waves tone="lavender" />
+      <Waves tone="sky" />
       <h2 id="stage-title" className="visually-hidden">
         {t.mascot.name}
       </h2>

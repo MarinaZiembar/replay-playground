@@ -182,7 +182,7 @@ export default function App() {
             id="css-editor"
             language="css"
             label={t.editor.css}
-            tone="mint"
+            tone="pink"
             value={code.css}
             onChange={updateCode('css')}
             placeholder={t.editor.cssPlaceholder}

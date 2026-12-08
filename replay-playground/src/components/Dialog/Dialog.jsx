@@ -6,7 +6,7 @@ import styles from './Dialog.module.css';
  * Modal accesible sobre <dialog> nativo: atrapa el foco, cierra con Esc,
  * hace inerte el resto de la página y devuelve el foco al botón que lo abrió.
  */
-export default function Dialog({ open, onClose, title, subtitle, tone = 'lavender', children }) {
+export default function Dialog({ open, onClose, title, subtitle, tone = 'sky', children }) {
   const ref = useRef(null);
   const returnFocusRef = useRef(null);
   const titleId = useId();

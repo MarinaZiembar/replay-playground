@@ -23,7 +23,7 @@
   font-size: clamp(1.9rem, 3.2vw, 2.4rem);
   line-height: 0.9;
   letter-spacing: -0.04em;
-  color: var(--navy);
+  color: var(--ink);
 }
 
 .re {
@@ -57,10 +57,10 @@
   gap: 8px;
   min-height: 44px;
   padding: 0 18px 0 14px;
-  border: 2px solid var(--navy);
+  border: 2px solid var(--ink);
   border-radius: 999px;
   background: transparent;
-  color: var(--navy);
+  color: var(--ink);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
@@ -86,17 +86,17 @@
 }
 
 .dotOrange { background: var(--orange); }
-.dotPink { background: var(--magenta); }
+.dotPink { background: var(--red); }
 
 .iconButton {
   display: grid;
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 2px solid var(--navy);
+  border: 2px solid var(--ink);
   border-radius: 50%;
   background: transparent;
-  color: var(--navy);
+  color: var(--ink);
   cursor: pointer;
   transition: background-color 0.2s ease;
 }
@@ -115,7 +115,7 @@
   display: inline-flex;
   padding: 3px;
   border-radius: 999px;
-  background: var(--navy);
+  background: var(--ink);
 }
 
 .langOption {
@@ -125,7 +125,7 @@
   border: 0;
   border-radius: 999px;
   background: transparent;
-  color: var(--cream);
+  color: var(--paper);
   font: inherit;
   font-size: 0.85rem;
   font-weight: 700;
@@ -136,7 +136,7 @@
 
 .langOption[aria-pressed='true'] {
   background: var(--yellow);
-  color: var(--navy);
+  color: var(--ink);
 }
 
 .langOption:focus-visible {

@@ -14,7 +14,7 @@
   padding: 8px 16px 8px 8px;
   border-radius: 999px;
   background: #fff;
-  color: var(--navy);
+  color: var(--ink);
   font-weight: 600;
   font-size: 1.05rem;
   text-decoration: none;
@@ -44,17 +44,17 @@ a.item:hover .badge {
   height: 44px;
   border-radius: 50%;
   border: 3px solid #fff;
-  outline: 2px solid var(--navy);
+  outline: 2px solid var(--ink);
   font-weight: 700;
   font-size: 0.95rem;
-  color: var(--navy);
+  color: var(--ink);
   transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-.royal { background: var(--royal); color: #fff; }
-.magenta { background: var(--magenta); }
+.blue { background: var(--blue); color: #fff; }
+.pink { background: var(--pink); }
 .orange { background: var(--orange); }
-.mint { background: var(--mint); }
+.green { background: var(--green); }
 .yellow { background: var(--yellow); }
 
 .arrow {
@@ -76,8 +76,8 @@ a.item:hover .badge {
   flex: none;
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--navy);
-  color: var(--cream);
+  background: var(--ink);
+  color: var(--paper);
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.06em;

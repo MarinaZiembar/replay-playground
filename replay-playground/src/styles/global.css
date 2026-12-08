@@ -15,29 +15,28 @@
 }
 
 :root {
-  /* Paleta inspirada en la ilustración de formas con caritas (estilo risografía) */
-  --cream: #faf7f2;
-  --navy: #23264a;
-  --lavender: #b4a6ec;
-  --lavender-light: #d3c9f6;
-  --yellow: #ebc63f;
-  --yellow-light: #f3da7c;
-  --orange: #f39a3b;
-  --tomato: #e8553a;
-  --magenta: #e45c9e;
-  --magenta-light: #f08fbf;
-  --royal: #3e6bb4;
-  --sky: #6fa9db;
-  --mint: #8fd0b5;
-  --peach: #f4b3b8;
+  /* Paleta inspirada en un afiche de collage de papel recortado */
+  --paper: #fbfaf6;
+  --ink: #1d1d1f;
+  --sky: #5da4de;
+  --sky-light: #8fc2ec;
+  --yellow: #f6c544;
+  --yellow-light: #fad97a;
+  --orange: #f07a3a;
+  --red: #e8553b;
+  --red-light: #f08a74;
+  --blue: #3550b5;
+  --green: #3e9b5a;
+  --pink: #eba4d4;
+  --gray: #a7a9ad;
 
   /* Textura granulada tipo riso */
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.25 0.9 0 0 0 -0.38'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.1 0 0 0 0 0.1 0 0 0 0 0.1 0.9 0 0 0 -0.4'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 
-  --ink-soft: #4a4d6b;
-  --line: #c9c4b4;
-  --code-text: #f6f3ea;
-  --code-muted: #a9acc8;
+  --ink-soft: #4a4a50;
+  --line: #cfcabd;
+  --code-text: #fbfaf6;
+  --code-muted: #a9a9ae;
 
   --font-sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: ui-monospace, 'SF Mono', 'Cascadia Code', Menlo, Consolas, monospace;
@@ -60,8 +59,8 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--cream);
-  color: var(--navy);
+  background: var(--paper);
+  color: var(--ink);
   font-family: var(--font-sans);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
@@ -74,7 +73,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 3px solid var(--navy);
+  outline: 3px solid var(--ink);
   outline-offset: 3px;
   border-radius: 6px;
 }
@@ -98,8 +97,8 @@ textarea {
   z-index: 100;
   padding: 10px 18px;
   border-radius: 999px;
-  background: var(--navy);
-  color: var(--cream);
+  background: var(--ink);
+  color: var(--paper);
   font-weight: 700;
   text-decoration: none;
   transform: translateY(-160%);

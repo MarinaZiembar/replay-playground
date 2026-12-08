@@ -5,12 +5,12 @@
   border: 0;
   border-radius: var(--radius-lg);
   background: transparent;
-  color: var(--navy);
+  color: var(--ink);
   overflow: visible;
 }
 
 .dialog::backdrop {
-  background: rgb(35 38 74 / 0.6);
+  background: rgb(29 29 31 / 0.6);
   backdrop-filter: blur(3px);
 }
 
@@ -26,13 +26,13 @@
   max-height: calc(100dvh - 24px);
   overflow: auto;
   border-radius: var(--radius-lg);
-  background: var(--cream);
+  background: var(--paper);
   padding: clamp(24px, 5vw, 40px);
-  border-top: 14px solid var(--lavender);
+  border-top: 14px solid var(--sky);
 }
 
-.magenta .card {
-  border-top-color: var(--magenta);
+.red .card {
+  border-top-color: var(--red);
 }
 
 .header {
@@ -66,8 +66,8 @@
   height: 44px;
   border: 0;
   border-radius: 50%;
-  background: var(--navy);
-  color: var(--cream);
+  background: var(--ink);
+  color: var(--paper);
   font-size: 1.75rem;
   line-height: 1;
   cursor: pointer;

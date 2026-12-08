@@ -13,7 +13,7 @@ function ribbon(y, amp) {
   return d;
 }
 
-export default function Waves({ tone = 'lavender', className = '' }) {
+export default function Waves({ tone = 'sky', className = '' }) {
   return (
     <svg
       className={`${styles.waves} ${styles[tone]} ${className}`}

@@ -3,7 +3,7 @@
   flex-direction: column;
   min-height: 0;
   border-radius: var(--radius-lg);
-  background: var(--grain), var(--navy);
+  background: var(--grain), var(--ink);
   overflow: hidden;
   animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--delay, 0ms);
@@ -11,11 +11,11 @@
 }
 
 .panel:focus-within {
-  box-shadow: 0 0 0 4px var(--cream), 0 0 0 7px var(--accent);
+  box-shadow: 0 0 0 4px var(--paper), 0 0 0 7px var(--accent);
 }
 
 .orange { --accent: var(--orange); }
-.mint { --accent: var(--mint); }
+.pink { --accent: var(--pink); }
 
 .bar {
   display: flex;
@@ -31,7 +31,7 @@
   padding: 6px 14px;
   border-radius: 999px;
   background: var(--accent);
-  color: var(--navy);
+  color: var(--ink);
   font-weight: 800;
   font-size: 0.85rem;
   letter-spacing: 0.08em;
@@ -43,7 +43,7 @@
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--navy);
+  background: var(--ink);
   transition: transform 0.3s ease;
 }
 
