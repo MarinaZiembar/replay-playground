@@ -6,7 +6,7 @@ export default function HelpDialog({ open, onClose }) {
   const { t } = useLanguage();
 
   return (
-    <Dialog open={open} onClose={onClose} title={t.help.title} tone="pink">
+    <Dialog open={open} onClose={onClose} title={t.help.title} tone="magenta">
       <div className={styles.list}>
         {t.help.items.map((item, i) => (
           <details key={item.q} className={styles.item} open={i === 0}>

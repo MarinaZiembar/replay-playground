@@ -12,12 +12,12 @@
   stroke-linecap: round;
 }
 
-.teal path {
-  stroke: var(--aqua);
+.lavender path {
+  stroke: var(--lavender-light);
 }
 
-.pink path {
-  stroke: var(--pink-light);
+.magenta path {
+  stroke: var(--magenta-light);
 }
 
 .yellow path {

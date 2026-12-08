@@ -47,7 +47,7 @@ export function getExample(lang = 'es') {
   min-height: 100vh;
   display: grid;
   place-items: center;
-  background: #F6F3EA;
+  background: #FAF7F2;
   font-family: system-ui, sans-serif;
 }
 
@@ -55,8 +55,8 @@ export function getExample(lang = 'es') {
   max-width: 280px;
   padding: 32px;
   border-radius: 24px;
-  background: #F5D66E;
-  color: #272B38;
+  background: #EBC63F;
+  color: #23264A;
   text-align: center;
 }
 
@@ -66,8 +66,8 @@ export function getExample(lang = 'es') {
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #272B38;
-  color: #F6F3EA;
+  background: #23264A;
+  color: #FAF7F2;
   font-size: 40px;
 }
 
@@ -76,8 +76,8 @@ export function getExample(lang = 'es') {
   margin-top: 8px;
   padding: 10px 20px;
   border-radius: 999px;
-  background: #DE6F92;
-  color: #272B38;
+  background: #E45C9E;
+  color: #23264A;
   font-weight: bold;
   text-decoration: none;
 }`,

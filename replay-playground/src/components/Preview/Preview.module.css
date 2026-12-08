@@ -4,7 +4,7 @@
   min-height: 0;
   padding: 0 10px 10px;
   border-radius: var(--radius-lg);
-  background: var(--pink);
+  background: var(--grain), var(--magenta);
   animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--delay, 0ms);
 }

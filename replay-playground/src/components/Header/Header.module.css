@@ -86,7 +86,7 @@
 }
 
 .dotOrange { background: var(--orange); }
-.dotPink { background: var(--pink); }
+.dotPink { background: var(--magenta); }
 
 .iconButton {
   display: grid;
