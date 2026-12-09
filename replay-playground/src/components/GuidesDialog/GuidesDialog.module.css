@@ -57,8 +57,53 @@ a.item:hover .badge {
 .green { background: var(--green); }
 .yellow { background: var(--yellow); }
 
-.arrow {
-  font-size: 1.2rem;
+.fileInfo {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+}
+
+.download {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.download svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+a.item:hover .download svg {
+  animation: drop 0.6s ease;
+}
+
+@keyframes drop {
+  40% { transform: translateY(3px); }
+}
+
+@media (max-width: 480px) {
+  .downloadLabel {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
 }
 
 .disabled {

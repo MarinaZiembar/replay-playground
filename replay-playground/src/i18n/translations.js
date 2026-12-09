@@ -1,16 +1,14 @@
-const NOTION_HTML = 'https://www.notion.so/marina-ziembar/HTML5-ee5e113bd83e421094a79573bf97068e';
-const NOTION_CSS = 'https://www.notion.so/marina-ziembar/CSS3-bf5db88e813d44f88c3bbe6d6ba09d5b';
 
 /**
  * Guías: los íconos y colores se comparten entre idiomas,
  * el texto se resuelve en cada paquete de idioma.
  */
 export const GUIDES = [
-  { id: 'intro', glyph: '{ }', color: 'blue', link: null },
-  { id: 'design', glyph: '✦', color: 'pink', link: null },
-  { id: 'html', glyph: '</>', color: 'orange', link: NOTION_HTML },
-  { id: 'css', glyph: '#', color: 'green', link: NOTION_CSS },
-  { id: 'jobs', glyph: '↑', color: 'yellow', link: null },
+  { id: 'intro', glyph: '{ }', color: 'blue', file: null },
+  { id: 'design', glyph: '✦', color: 'pink', file: null },
+  { id: 'html', glyph: '</>', color: 'orange', file: '/guias/replay-guia-html.pdf', size: '544 KB' },
+  { id: 'css', glyph: '#', color: 'green', file: '/guias/replay-guia-css.pdf', size: '680 KB' },
+  { id: 'jobs', glyph: '↑', color: 'yellow', file: null },
 ];
 
 export const translations = {
@@ -62,8 +60,10 @@ export const translations = {
     },
     guides: {
       title: 'Guías de programación',
-      subtitle: 'Aprendé con contenido teórico creado especialmente para quienes recién empiezan.',
+      subtitle: 'Descargá las guías en PDF: contenido teórico creado especialmente para quienes recién empiezan.',
       soon: 'Próximamente',
+      download: 'Descargar PDF',
+      fileInfo: (size) => `PDF, ${size}`,
       items: {
         intro: 'Introducción a la programación',
         design: 'Diseño web básico',
@@ -153,8 +153,10 @@ export const translations = {
     guides: {
       title: 'Programming guides',
       subtitle:
-        'All the theory you need to learn the basics, made for people who are just starting to code. For now, guides are only available in Spanish.',
+        'Download the guides as PDFs: all the theory you need to learn the basics, made for people who are just starting to code. For now, guides are only available in Spanish.',
       soon: 'Coming soon',
+      download: 'Download PDF',
+      fileInfo: (size) => `PDF in Spanish, ${size}`,
       items: {
         intro: 'Programming 101',
         design: 'Web design 101',
