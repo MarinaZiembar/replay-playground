@@ -4,14 +4,22 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Replay · Playground de HTML y CSS</title>
-    <meta name="description" content="Aprendé HTML y CSS jugando: escribí código y mirá el resultado al instante, con la ayuda de Aster." />
+    <meta name="description" content="Replay es un playground gratuito para aprender HTML y CSS jugando: escribí código, mirá el resultado al instante y practicá con guías para principiantes, con la ayuda de Aster." />
+    <meta name="keywords" content="HTML, CSS, playground, aprender a programar, editor online, principiantes, diseño web, Replay" />
+    <meta name="author" content="Marina Ziembar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://replay-playground.vercel.app/" />
+    <meta name="application-name" content="Replay" />
+    <meta name="apple-mobile-web-app-title" content="Replay" />
     <meta name="theme-color" content="#5DA4DE" />
     <meta name="color-scheme" content="light" />
 
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <!-- Íconos (el ?v= fuerza a los navegadores a dejar de usar el favicon viejo en caché) -->
+    <link rel="icon" href="/favicon.ico?v=3" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+    <link rel="manifest" href="/site.webmanifest?v=3" />
     <link rel="preload" href="/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin />
 
     <!-- Open Graph -->
@@ -22,7 +30,9 @@
     <meta property="og:url" content="https://replay-playground.vercel.app/" />
     <meta property="og:title" content="Replay · Playground de HTML y CSS" />
     <meta property="og:description" content="Aprendé HTML y CSS jugando: escribí código y mirá el resultado al instante." />
-    <meta property="og:image" content="https://replay-playground.vercel.app/og-image.png" />
+    <meta property="og:image" content="https://replay-playground.vercel.app/og-image.png?v=3" />
+    <meta property="og:image:secure_url" content="https://replay-playground.vercel.app/og-image.png?v=3" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Aster, la mascota asterisco de Replay, junto al logo y el texto: aprendé HTML y CSS jugando." />
@@ -31,7 +41,31 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Replay · Playground de HTML y CSS" />
     <meta name="twitter:description" content="Aprendé HTML y CSS jugando: escribí código y mirá el resultado al instante." />
-    <meta name="twitter:image" content="https://replay-playground.vercel.app/og-image.png" />
+    <meta name="twitter:image" content="https://replay-playground.vercel.app/og-image.png?v=3" />
+    <meta name="twitter:image:alt" content="Aster, la mascota asterisco de Replay, junto al logo y el texto: aprendé HTML y CSS jugando." />
+
+    <!-- Datos estructurados -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Replay",
+        "alternateName": "Replay Playground",
+        "url": "https://replay-playground.vercel.app/",
+        "description": "Playground gratuito para aprender HTML y CSS jugando, con vista previa en vivo y guías para principiantes.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "inLanguage": ["es", "en"],
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://replay-playground.vercel.app/og-image.png",
+        "author": {
+          "@type": "Person",
+          "name": "Marina Ziembar",
+          "url": "https://marina-ziembar.vercel.app"
+        }
+      }
+    </script>
   </head>
   <body>
     <noscript>Replay necesita JavaScript para funcionar. / Replay needs JavaScript to run.</noscript>

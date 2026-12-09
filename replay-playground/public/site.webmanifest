@@ -1,5 +1,7 @@
 {
   "name": "Replay · Playground de HTML y CSS",
+  "description": "Aprendé HTML y CSS jugando.",
+  "lang": "es",
   "short_name": "Replay",
   "start_url": "/",
   "display": "standalone",

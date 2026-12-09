@@ -1,5 +1,5 @@
 import Mascot from '../Mascot/Mascot';
-import Waves from '../Waves/Waves';
+import FloatingAsterisks from '../FloatingAsterisks/FloatingAsterisks';
 import { SOCIAL } from '../../i18n/translations';
 import { useLanguage } from '../../i18n/LanguageContext';
 import styles from './Footer.module.css';
@@ -28,7 +28,7 @@ export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={styles.parade} aria-hidden="true">
-        <Waves tone="yellow" />
+        <FloatingAsterisks layout="footer" tone="yellow" />
         {PARADE.map((m, i) => (
           <div key={m.mood} className={styles.friend} style={{ '--i': i }}>
             <Mascot mood={m.mood} legs={m.legs} size={84} look={{ x: i % 2 ? -0.6 : 0.6, y: 0 }} />

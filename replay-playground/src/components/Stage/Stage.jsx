@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import Mascot from '../Mascot/Mascot';
-import Waves from '../Waves/Waves';
+import FloatingAsterisks from '../FloatingAsterisks/FloatingAsterisks';
 import { useLanguage } from '../../i18n/LanguageContext';
 import styles from './Stage.module.css';
 
@@ -19,7 +19,7 @@ export default function Stage({ mascot, onPoke, onExample, onClear, onDownload, 
 
   return (
     <section className={styles.stage} aria-labelledby="stage-title">
-      <Waves tone="sky" />
+      <FloatingAsterisks layout="stage" tone="sky" />
       <h2 id="stage-title" className="visually-hidden">
         {t.mascot.name}
       </h2>
